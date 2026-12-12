@@ -8,7 +8,7 @@ import org.powernukkitx.item.definition.ItemDefinition;
 public class ItemApple extends ItemFood {
     public static final ItemDefinition DEFINITION = FOOD.toBuilder()
             .nutrition(4)
-            .saturation(2.4f)
+            .saturation(2.7f)
             .build();
 
     public ItemApple() {
